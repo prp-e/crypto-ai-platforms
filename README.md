@@ -153,3 +153,23 @@ A break through image generation platform, offering their own models for creatin
 
 - Cons: 
     - Not supporting SOL coins
+
+## Payment tools for AI services
+
+### [ROZO Checkout](https://rozo.ai/)
+
+ROZO helps developers pay for AI credits, including OpenRouter top-ups, using an existing payment link.
+
+- Payment options:
+    - Crypto
+        - USDC or USDT on supported networks
+        - ETH, BNB, POL, SOL or BTC over Lightning when available for the invoice
+        - Check [current currency and network options](https://checkout.rozo.ai/pay-with) before paying.
+
+- Pros:
+    - Developers can request a quote from an [agent or CLI](https://github.com/RozoAI/rozo-checkout-skill) before committing funds.
+    - Users can pay from their own wallet without giving the agent a private key.
+
+- Cons:
+    - Supported assets and networks depend on the invoice.
+    - Service and network fees apply. OpenRouter crypto top-ups are non-refundable.
